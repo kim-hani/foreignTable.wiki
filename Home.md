@@ -5,13 +5,14 @@
 
 ## 📚 문서 목록 (Documents)
 
-* **[[🌿 브랜치 전략 (Branch Strategy)]]** * 브랜치 명명 규칙 및 관리 전략을 확인하세요.
+* **[[🌿 브랜치 전략 (Branch Strategy)]]** — 브랜치 명명 규칙 및 관리 전략
 
-* **[[💾 커밋 컨벤션 (Commit Convention)]]** * Git 커밋 메시지 작성 규칙입니다. (작성 예정)
+* **[[💾 커밋 컨벤션 (Commit Convention)]]** — Git 커밋 메시지 작성 규칙
 
-* **[[📨 Pull Request 규칙 (PR Guidelines)]]** * PR 템플릿 및 리뷰 가이드입니다. (작성 예정)
+* **[[📨 Pull Request 규칙 (PR Guidelines)]]** — PR 템플릿 및 리뷰 가이드
 
-* **[[📝 코드 컨벤션 (Code Convention)]]** * Java/Spring 코드 작성 표준입니다. (작성 예정)
+* **[[📝 코드 컨벤션 (Code Convention)]]** — Java/Spring 코드 작성 표준 (필독)
 
 ---
+
 > 우측 사이드바(Pages)에서도 전체 문서 목록을 확인할 수 있습니다.
