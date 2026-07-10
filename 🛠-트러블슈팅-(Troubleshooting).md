@@ -11,7 +11,7 @@
 ### RAG 고도화 (#42)
 
 - [[🛠 임베딩 차원 불일치 (RAG Embedding Dimension)]] — 모델·설정·테이블 차원이 셋 다 안 맞으면 저장이 깨진다. 3072차원이 인덱스 한계를 넘는 문제까지.
-- pgvector + PostGIS 공존 이미지 _(작성 예정)_
+- [[🛠 PostGIS pgvector 공존 이미지 (Postgres Extensions)]] — PostGIS랑 pgvector를 한 DB에 올리려고 도커 이미지를 직접 구운 이야기. 확장의 "설치"와 "활성화"가 다른 단계라는 함정까지.
 - Gemini 임베딩 api-key 미상속 _(작성 예정)_
 
 ### 실시간 채팅 (#43)
