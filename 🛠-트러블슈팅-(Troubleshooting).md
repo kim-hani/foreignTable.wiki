@@ -12,7 +12,7 @@
 
 - [[🛠 임베딩 차원 불일치 (RAG Embedding Dimension)]] — 모델·설정·테이블 차원이 셋 다 안 맞으면 저장이 깨진다. 3072차원이 인덱스 한계를 넘는 문제까지.
 - [[🛠 PostGIS pgvector 공존 이미지 (Postgres Extensions)]] — PostGIS랑 pgvector를 한 DB에 올리려고 도커 이미지를 직접 구운 이야기. 확장의 "설치"와 "활성화"가 다른 단계라는 함정까지.
-- Gemini 임베딩 api-key 미상속 _(작성 예정)_
+- [[🛠 Gemini 임베딩 api-key 미상속 (Embedding API Key)]] — 리뷰 요약에 쓰던 Gemini 키를 임베딩에도 쓰려다 project-id를 달라고 터진 이야기. 채팅과 임베딩은 인증을 각자 챙겨야 한다.
 
 ### 실시간 채팅 (#43)
 
