@@ -16,7 +16,7 @@
 
 ### 실시간 채팅 (#43)
 
-- CORS preflight가 인증에 막힘 _(작성 예정)_
+- [[🛠 CORS preflight 인증 차단 (CORS Preflight Auth)]] — 토큰 없는 preflight(OPTIONS)가 인증 필터에 먼저 막혀 채팅 API가 시작도 못 했던 이야기. CORS를 Security 필터 안으로 옮겨 해결.
 - WebSocket 핸드셰이크엔 인증 헤더가 없다 _(작성 예정)_
 
 ### 색인 리팩터링 (#44)
